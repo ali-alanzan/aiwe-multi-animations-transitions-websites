@@ -45,3 +45,42 @@
     text-decoration: none;
 }
 
+
+
+
+.header-default .col-lg-3 h3 {
+    float: left;
+    margin: 3px;
+    margin-top: 24px;
+    font-style: italic;
+    color: #ddd6ff;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.header-default .col-lg-3 h3:first-of-type {
+	font-weight: bold;
+	font-size: 1.8em;
+}
+.header-default .col-lg-3 h3:last-of-type {
+	margin-left: 30px;
+}
+
+.header-default .col-lg-3 a > span {
+	padding: 1.5px 0;
+	width: 25px;
+	box-shadow: 0 0px 50px #fff;
+	background-color: rgba(255, 255, 255, 1);
+	opacity: .8;
+	border-radius: 3px;
+	position: absolute;
+	top: 55px;
+	left: -50px;
+	animation: nameplay 5s linear 5s infinite;
+	-webkit-animation: nameplay 5s linear 5s infinite;
+	-moz-animation: nameplay 5s linear 5s infinite;
+	transition: all 0.5s ease-in-out;
+	-webkit-transition: all 0.5s ease-in-out;
+	-moz-transition: all 0.5s ease-in-out;
+	-ms-transition: all 0.5s ease-in-out;
+	-o-transition: all 0.5s ease-in-out;
+}

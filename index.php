@@ -47,3 +47,38 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 
 
 </div>
+
+
+
+
+
+
+<hr>
+	<div class="row footer"> <!-- . ROW ** -->
+		<div class="col-lg-6">
+			<p class="text-left">
+				© Copyright 2018 Ali Alanzan. All Rights Reserved <a href="<?php  echo $dir; ?>privacy/">Privacy Policy</a>
+			</p>
+		</div>
+
+		<div class="col-lg-6">
+			<div class="col-lg-4 pull-left">
+				<a target="_blank" href="https://facebook.com/ali.soria.77">facebook</a>
+			</div>
+			<div class="col-lg-4 pull-left">
+				<a target="_blank" href="https://instagram.com/ali.soria.77">instagram</a>
+			</div>
+			<div class="col-lg-4 pull-left">
+				<a target="_blank" href="https://www.linkedin.com/in/ali-alyousef-851600141/">LinkedIn</a>
+			</div>
+		</div>
+	</div> <!-- .// ROW ** -->
+
+</div> <!-- .// CONTAINER FLUID ** -->
+
+ 	<script src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+	<script src="<?php echo $dir; ?>assest/js/scripts.js"></script>
+	</body>
+</html>

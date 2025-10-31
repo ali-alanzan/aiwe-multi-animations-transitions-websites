@@ -1,0 +1,12 @@
+@keyframes nameplay {
+    from { 
+        left: -50px;
+        opacity: .8;
+        width: 50px;
+    }
+    to {
+        left: 130px; 
+        opacity: .1;
+        width:150px;
+    }
+}
