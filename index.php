@@ -73,6 +73,76 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 
 
 
+<!-- SERVIVES -->
+	
+	<div class="row header-services"> <!-- . ROW ** -->
+		<div class="col-lg-12">
+				<div class="col-lg-9">
+					<h3 class="text-left page-header">
+						Services
+					</h3>
+				</div>
+				<div class="col-lg-3">
+					<span>		
+						<i class="fas fa-cog config-cycle"></i>
+						<i class="fas fa-user-friends"></i>
+					</span>
+				</div>
+			</div>
+			<div class="col-lg-12">
+				<div class="col-lg-4">
+					<p class="text-left">
+						Web Developer
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Web Design
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Web Security
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Hosting Provider
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						System Admin
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Problem Solving
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Software Mobile
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Software Computer
+					</p>
+				</div>
+				<div class="col-lg-4">
+					<p class="text-left">
+						Extra Services +
+					</p>
+				</div>
+			</div>
+		<div class="col-lg-12 end-line-border">
+			<div></div>
+		</div>
+	</div> <!-- .// ROW ** -->
+
+
+
 
 
 
