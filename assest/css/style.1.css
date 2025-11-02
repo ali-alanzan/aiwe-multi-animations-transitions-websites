@@ -249,7 +249,7 @@
 }
 
 
-
+.header-business h3,
 .header-services h3 {
 	margin: 20px auto;
 	display: inline-block;
@@ -280,3 +280,71 @@
 	margin: 2px auto;
 	background-color: #336988;
 }
+
+
+
+
+/* Business section */
+
+.header-business .span-bg-animation {
+	display: block;
+	position: absolute;
+	right: 0;
+	height: 200px;
+	text-align: right;
+	background-image: url('http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/images/simple_world_maps_vector_578782.jpg');
+	padding: 0;
+}
+
+.header-business .span-bg-animation > div {
+	background-color: rgba(127, 163, 171, 0.7);
+	width: 100%;
+	height: 100%;
+	float: left;
+	padding: 15px 0;
+}
+
+
+.header-business .span-bg-animation span {
+	width: 20%;
+	display: inline-block;
+	margin: 5px auto;
+	margin-left: 50%;
+	margin-right: 5%;
+	padding: 10px 0;
+	border-radius: 10px;
+	background-color: #4a768f;
+}
+
+.header-business .span-bg-animation span small {
+	width: 8px;
+	height: 8px;
+	margin-right: 10px;
+	background-color: #fff;
+	display: block;
+	float: right;
+	border-radius: 50%;
+}
+
+
+.header-business .span-bg-animation span small:first-of-type {
+	transition: all .5s ease-in-out;
+	-webkit-transition: all .5s ease-in-out;
+	-moz-transition: all .5s ease-in-out;
+	animation: busfirstplay 4s linear 1ms infinite;
+	-webkit-animation: busfirstplay 4s linear 1ms infinite;
+	-moz-animation: busfirstplay 4s linear 1ms infinite;
+}
+.header-business .span-bg-animation span small:last-of-type {
+	transition: all .5s ease-in-out;
+	-webkit-transition: all .5s ease-in-out;
+	-moz-transition: all .5s ease-in-out;
+	animation: busnthplay 5s linear 1ms infinite;
+	-webkit-animation: busnthplay 5s linear 1ms infinite;
+	-moz-animation: busnthplay 5s linear 1ms infinite;
+}
+
+
+/* 
+
+ */

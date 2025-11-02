@@ -143,6 +143,58 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 
 
 
+	
+	<?php
+		/*
+
+		 */
+	?>
+
+<div class="row header-business"> <!-- . ROW ** -->
+		<div class="col-lg-12">
+            <div class="col-lg-6">
+                <h3 class="text-left">
+                    Business
+                </h3>
+            </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="row">
+
+                <div class="col-lg-6">
+					<p class="text-left">
+						Have Idea Need Convert it to Reality
+					</p>
+					<p class="text-left">
+						Have Any Question Need Answer for It .. 
+					</p>
+					<p class="text-left">
+						Have Business Need Push It Into Technology Race 
+					</p>
+					<p class="text-left">
+						until you with us your Idea will be clear for you
+					</p>
+					<p class="text-left">
+						Just feel free and contact me <a href="mailto:service@alialanzan.online">service@alialanzan.online</a>
+					</p>
+				</div>
+
+				<div class="col-lg-6 span-bg-animation">
+					<div class="col-lg-12">
+						<span><small></small><small></small></span>
+						<span><small></small><small></small></span>
+						<span><small></small><small></small></span>
+					</div>
+				</div>
+            </div>
+        </div>
+		<div class="col-lg-12 end-line-border">
+			<div></div>
+		</div>
+	</div> <!-- .// ROW ** -->
+	
+
+
 
 
 

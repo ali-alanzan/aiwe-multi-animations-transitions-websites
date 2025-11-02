@@ -113,3 +113,60 @@
         transform: rotate(360deg);
     }
 }
+
+/* BUSINESS PLAY FIRST TYPE */
+@keyframes busfirstplay {
+  0%   {background-color: #fff;}
+  20%  {background-color: #4D0CE8;}
+  40%  {background-color: #00EAFF;}
+  60%  {background-color: #A8FF0D;}
+  80%  {background-color: #E8990C;}
+  100% {background-color: #FF0000;}
+}
+
+@-webkit-keyframes busfirstplay {
+  0%   {background-color: #fff;}
+  20%  {background-color: #4D0CE8;}
+  40%  {background-color: #00EAFF;}
+  60%  {background-color: #A8FF0D;}
+  80%  {background-color: #E8990C;}
+  100% {background-color: #FF0000;}
+}
+
+@-moz-keyframes busfirstplay {
+  0%   {background-color: #fff;}
+  20%  {background-color: #4D0CE8;}
+  40%  {background-color: #00EAFF;}
+  60%  {background-color: #A8FF0D;}
+  80%  {background-color: #E8990C;}
+  100% {background-color: #FF0000;}
+}
+
+@keyframes busnthplay {
+  0%   {background-color: #fff;}
+  20%  {background-color: #0DFFA2;}
+  40%  {background-color: #E1E80C;}
+  60%  {background-color: #E80CC6;}
+  80%  {background-color: #FF7900;}
+  100% {background-color: #0042FF;}
+}
+
+@-webkit-keyframes busnthplay {
+  0%   {background-color: #fff;}
+  20%  {background-color: #0DFFA2;}
+  40%  {background-color: #E1E80C;}
+  60%  {background-color: #E80CC6;}
+  80%  {background-color: #FF7900;}
+  100% {background-color: #0042FF;}
+}
+
+@-moz-keyframes busnthplay {
+  0%   {background-color: #fff;}
+  20%  {background-color: #0DFFA2;}
+  40%  {background-color: #E1E80C;}
+  60%  {background-color: #E80CC6;}
+  80%  {background-color: #FF7900;}
+  100% {background-color: #0042FF;}
+}
+
+
