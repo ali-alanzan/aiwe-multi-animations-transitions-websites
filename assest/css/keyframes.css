@@ -1,3 +1,11 @@
+/*
+  Auther:Ali;
+*/
+/*
+	KEY FRAMES
+*/
+/* @TODO Add -webkit- for every @keyframe, @-webkit-keyframes, @-moz-keyframes */
+
 @keyframes nameplay {
     from { 
         left: -50px;
@@ -10,3 +18,62 @@
         width:150px;
     }
 }
+
+
+@-webkit-keyframes nameplay {
+    from { 
+        left: -50px;
+        opacity: .8;
+        width: 50px;
+    }
+    to {
+        left: 130px; 
+        opacity: .1;
+        width:150px;
+    }
+}
+
+
+@-moz-keyframes nameplay {
+    from { 
+        left: -50px;
+        opacity: .8;
+        width: 50px;
+    }
+    to {
+        left: 130px; 
+        opacity: .1;
+        width:150px;
+    }
+}
+
+@keyframes increase {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.5);
+    }
+}
+
+@-webkit-keyframes increase {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.5);
+    }
+}
+
+@-moz-keyframes increase {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.5);
+    }
+}
+
+
+
+

@@ -46,6 +46,29 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 	</div> <!-- .// ROW ** -->
 
 
+
+<!-- KNOW ME -->
+	<div class="row"> <!-- . ROW ** -->
+		<div class="col-lg-12 header-background">
+			<div class="col-lg-12 hd-back"></div>
+			<div class="col-lg-12 hd-cont text-center">
+				<i class="far fa-star"></i>
+				<h3>
+					Know Me
+				</h3>
+				<p>
+					Hello Gents, Aiwesoft.com Team is Joined the Programming Market in 2017, Idea and name Established in 2025, After +500 Success project and +100 Live project serving millions of people
+				</p>
+				<p>
+					This project is made in 2019, and this is used in learning purposes
+				</p>
+				<p>
+					I'm believe that My Life for learn, Love, Tech, creative, knowledge, problem solving ,, everything i can do ..
+				</p>
+			</div>
+		</div>
+	</div>	<!-- .// ROW ** -->
+	
 </div>
 
 
