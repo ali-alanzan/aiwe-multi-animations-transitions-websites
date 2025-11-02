@@ -68,8 +68,8 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 			</div>
 		</div>
 	</div>	<!-- .// ROW ** -->
+
 	
-</div>
 
 
 
@@ -85,17 +85,12 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 		</div>
 
 		<div class="col-lg-6">
-			<div class="col-lg-4 pull-left">
-				<a target="_blank" href="https://facebook.com/ali.soria.77">facebook</a>
-			</div>
-			<div class="col-lg-4 pull-left">
-				<a target="_blank" href="https://instagram.com/ali.soria.77">instagram</a>
-			</div>
-			<div class="col-lg-4 pull-left">
-				<a target="_blank" href="https://www.linkedin.com/in/ali-alyousef-851600141/">LinkedIn</a>
+			<div class="row">
+				
 			</div>
 		</div>
 	</div> <!-- .// ROW ** -->
+
 
 </div> <!-- .// CONTAINER FLUID ** -->
 

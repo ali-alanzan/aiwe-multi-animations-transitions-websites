@@ -77,3 +77,27 @@
 
 
 
+
+
+/* STAR PLAY BACKGROUND */
+@keyframes starplay {
+  0%{transform: rotate(0deg);    top:0%;left:0%;}
+  25%{transform: rotate(360deg); top:100%;left:100%;}
+  50%{transform: rotate(0deg);   top:100%;left:0%;}
+  75%{transform: rotate(360deg); top:0%;left:100%;}
+  100%{transform: rotate(0deg);  top:100%;left:0%;}
+}
+@-webkit-keyframes starplay {
+  0%{transform: rotate(0deg); top:0%;left:0%;}
+  25%{transform: rotate(360deg); top:100%;left:100%;}
+  50%{transform: rotate(0deg); top:100%;left:0%;}
+  75%{transform: rotate(360deg); top:0%;left:100%;}
+  100%{transform: rotate(0deg); top:100%;left:0%;}
+}
+@-moz-keyframes starplay {
+  0%{transform: rotate(0deg); top:0%;left:0%;}
+  25%{transform: rotate(360deg); top:100%;left:100%;}
+  50%{transform: rotate(0deg); top:100%;left:0%;}
+  75%{transform: rotate(360deg); top:0%;left:100%;}
+  100%{transform: rotate(0deg); top:100%;left:0%;}
+}
