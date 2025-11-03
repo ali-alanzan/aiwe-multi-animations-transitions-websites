@@ -170,3 +170,141 @@
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SPAN TECHNOLOGY BOX PLAY */
+@keyframes spanplay_a {
+  0%{top: 0;right: 0;}
+  100%{top: 200px;right: 40%;}
+}
+
+@keyframes spanplay_b {
+  0%{top: 200px;right: 0%;}
+  100%{top: 0px;right: 40%;}
+}
+
+
+@keyframes spanplay_c {
+  0%{top: 0;right: 40%;}
+  100%{top: 200px;right: 80%;}
+}
+
+@keyframes spanplay_d {
+  0%{top: 200px;right: 80%;}
+  100%{top: 0px;right: 100%;}
+}
+
+
+
+@keyframes spanplay_e {
+  0%{top: 0;left: 0;}
+  100%{top: 200px;left: 40%;}
+}
+
+
+@keyframes spanplay_f {
+  0%{background-color: #f00;}
+  100%{background-color: #fff;}
+}
+
+
+@-webkit-keyframes spanplay_a {
+  0%{top: 0;right: 0;}
+  100%{top: 200px;right: 40%;}
+}
+
+@-webkit-keyframes spanplay_b {
+  0%{top: 200px;right: 0%;}
+  100%{top: 0px;right: 40%;}
+}
+
+
+@-webkit-keyframes spanplay_c {
+  0%{top: 0;right: 40%;}
+  100%{top: 200px;right: 80%;}
+}
+
+@-webkit-keyframes spanplay_d {
+  0%{top: 200px;right: 80%;}
+  100%{top: 0px;right: 100%;}
+}
+
+
+
+@-webkit-keyframes spanplay_e {
+  0%{top: 0;left: 0;}
+  100%{top: 200px;left: 40%;}
+}
+
+
+@-webkit-keyframes spanplay_f {
+  0%{background-color: #f00;}
+  100%{background-color: #fff;}
+}
+
+
+@-moz-keyframes spanplay_a {
+  0%{top: 0;right: 0;}
+  100%{top: 200px;right: 40%;}
+}
+
+@-moz-keyframes spanplay_b {
+  0%{top: 200px;right: 0%;}
+  100%{top: 0px;right: 40%;}
+}
+
+
+@-moz-keyframes spanplay_c {
+  0%{top: 0;right: 40%;}
+  100%{top: 200px;right: 80%;}
+}
+
+@-moz-keyframes spanplay_d {
+  0%{top: 200px;right: 80%;}
+  100%{top: 0px;right: 100%;}
+}
+
+
+
+@-moz-keyframes spanplay_e {
+  0%{top: 0;left: 0;}
+  100%{top: 200px;left: 40%;}
+}
+
+
+@-moz-keyframes spanplay_f {
+  0%{background-color: #f00;}
+  100%{background-color: #fff;}
+}

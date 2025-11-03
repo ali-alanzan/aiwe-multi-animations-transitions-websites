@@ -307,6 +307,7 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 							<i class="fas fa-cog config-cycle"></i>
 						</div>
 						<div class="canvas-play">
+
 						</div>
 					</div>
 				</div>
