@@ -500,3 +500,69 @@ Tech section
 	height: 30px;
 	z-index: 999;
 }	
+
+
+
+
+
+.end-th{
+	width: 100%;
+	float: right;
+	padding: 20px 0;
+	margin: 20px auto;
+	background-color: #4a768f;
+	-webkit-clip-path: polygon(100% 0%, 100% 0, 100% 100%, 50% 50%, 0 100%, 0 0);
+	clip-path: polygon(100% 0%, 100% 0, 100% 100%, 50% 50%, 0 100%, 0 0);
+	-moz-clip-path: polygon(100% 0%, 100% 0, 100% 100%, 50% 50%, 0 100%, 0 0);
+}
+
+
+
+
+
+
+
+.header-skills h3 {
+	width: 96%;
+	background-color: #336188;
+	padding: 10px 15px;
+	color: #fff;
+	margin-top: 20px;
+	border-radius: 4px;
+	box-shadow: 1px 1px 1px #4bff35;
+	-webkit-box-shadow: 1px 1px 1px #4bff35;
+	-moz-box-shadow: 1px 1px 1px #4bff35;
+}
+
+
+.header-skills div:last-of-type span {
+	/* margin: 3px; */
+	/* display: inline-block; */
+	/* background-color: #336188; */
+	/* color: #fff; */
+	/* padding: 8px; */
+	/* border-radius: 5px; */
+	/* text-align: center; */
+	/* font-size: 1.1em; */
+}
+
+.header-skills .in-prograss {
+  border: 0;
+  background: #eee;
+  border-radius: 100px;
+}
+
+.header-skills .in-prograss::-moz-progress-bar {
+  border-radius: 100px;
+  background: linear-gradient(to right, rgba(51, 105, 136, .1), rgba(51, 105, 136, 1));
+}
+
+.header-skills .in-prograss::-webkit-progress-bar {
+  background: #eee;
+  border-radius: 100px;
+}
+
+.header-skills .in-prograss::-webkit-progress-value {
+  border-radius: 100px;
+  background: linear-gradient(to right, rgba(51, 105, 136, .1), rgba(51, 105, 136, 1));
+} 

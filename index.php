@@ -318,6 +318,108 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 	</div> <!-- .// ROW ** -->
 
 
+
+
+	<div class="row header-skills">  <!-- . ROW ** -->
+		<div class="col-lg-6">
+			<div class="col-lg-12">
+				<h3 class="text-left">
+					Skills
+				</h3>
+				<small>Done</small>
+			</div>
+			<div class="col-lg-12">
+				<span>Tv Networks</span>
+				<span>Computer Software</span>
+				<span>Computer Hardware</span>
+				<span>Mobile Software</span>
+				<span>Mobile Hardware</span>
+				<span>System Admin</span>
+				<span>Web Hosting</span>
+				<span>Web Desiner</span>
+				<span>Web Developer</span>
+				<span>Connections</span>
+				<span>SEO</span>
+				<span>Social Media</span>
+				<span>Front-End</span>
+				<span>Back-End</span>
+				<span>Html5</span>
+				<span>Css3</span>
+				<span>Draw</span>
+				<span>Animation</span>
+				<span>Javascript</span>
+				<span>Javascript OOP</span>
+				<span>RegExp</span>
+				<span>JQuery</span>
+				<span>VueJs</span>
+				<span>Ajax</span>
+				<span>Json</span>
+				<span>Xml</span>
+				<span>Cms</span>
+				<span>Mvc</span>
+				<span>Security</span>
+				<span>Data Anylisis</span>
+				<span>DataBase</span>
+				<span>MySql</span>
+				<span>Sqli</span>
+				<span>PHP</span>
+				<span>PHP PDO</span>
+				<span>PHP OOP</span>
+				<span>Apis</span>
+				<span>Problems</span>
+				<span>Mac</span>
+				<span>Window</span>
+				<span>Office</span>
+				<span>Linux</span>
+				<span>Dos</span>
+				<span>Cmd</span>
+				<span>...</span>
+			</div>
+		</div>
+
+		<div class="col-lg-6">
+			<div class="col-lg-12">
+				<h3 class="text-left">
+					Learn
+				</h3>
+				<small>In Progress</small>
+				<progress class="in-prograss" max="100" value="100" aria-valuemax="100" aria-valuemin="0" aria-valuenow="50" tabindex="-1"></progress>
+			</div>
+			<div class="col-lg-12">
+				<span>Last School Degree</span>
+				<span>Math Engineering</span>
+				<span>Computer Science</span>
+				<span>University</span>
+				<span>Couching</span>
+				<span>Written</span>
+				<span>Speed Reading</span>
+				<span>Speed Learning</span>
+				<span>Focus</span>
+				<span>Meditation</span>
+				<span>Time Mangment</span>
+				<span>Network Engineering</span>
+				<span>Date Anylisis</span>
+				<span>Networks</span>
+				<span>Connections</span>
+				<span>Android Developer</span>
+				<span>Desktop Developer</span>
+				<span>Games Developer</span>
+				<span>ReactJs</span>
+				<span>Redux</span>
+				<span>AngularJs</span>
+				<span>ExpressJs</span>
+				<span>NodeJs</span>
+				<span>MongoDB</span>
+				<span>Python</span>
+				<span>Java</span>
+				<span>Canvase Draw</span>
+				<span>More..</span>
+			</div>
+		</div>
+
+	</div>  <!-- .// ROW ** -->
+
+
 <hr>
 	<div class="row footer"> <!-- . ROW ** -->
 		<div class="col-lg-6">
