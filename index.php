@@ -272,6 +272,51 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 
 
 
+
+
+	<div class="row hd-tech header-works"> <!-- . ROW ** -->
+		<div class="col-lg-12 text-left">
+				<div class="col-lg-6 pull-left">
+					<h3>
+						Works
+					</h3>
+					<p>
+						Software Mobile: 5 years
+					</p>
+					<p>
+						Hardware Mobile: 3 years
+					</p>
+					<p>
+						Software Computer: 2 years
+					</p>
+					<p>
+						Hardware Computer: 2 years
+					</p>
+					<p>
+						Hosting Provider: 2 years
+					</p>
+					<p>
+						programmer / full stack web developer    years
+					</p>
+				</div>		
+				<div class="col-lg-6 pull-right">
+					<div class="canvas-container">
+						<div class="canvas-background">
+							<i class="fas fa-cog config-cycle"></i>
+							<i class="fas fa-cog config-cycle"></i>
+							<i class="fas fa-cog config-cycle"></i>
+						</div>
+						<div class="canvas-play">
+						</div>
+					</div>
+				</div>
+		</div>
+		<div class="col-lg-12 end-th">
+			<div></div>
+		</div>
+	</div> <!-- .// ROW ** -->
+
+
 <hr>
 	<div class="row footer"> <!-- . ROW ** -->
 		<div class="col-lg-6">
