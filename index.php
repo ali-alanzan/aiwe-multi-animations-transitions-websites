@@ -197,6 +197,80 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 
 
 
+	<div class="row hd-tech header-technology"> <!-- . ROW ** -->
+		<br>
+		<div class="col-lg-12 text-left">
+			<div class="col-lg-6 pull-left">
+					<h3 class="text-left">
+						Technology
+					</h3>
+					<p>
+						technology is my first friend in this world
+					</p>
+					<p>
+						At 2006 start fixing hardware mobile & computer
+					</p>
+					<p>
+					    setup system, dos admin, software problems, hardware problems,
+					</p>
+					<p>
+						try to test everything, options, futures, functions, apps, games ..
+					</p>
+				</div>
+				<div class="col-lg-6 pull-left works-table-plays">
+					<?php 
+						for ($W=1;$W<=4;$W+=1) {
+							echo '
+							<span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							<span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							<span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							<span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							<span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							';
+						}
+					?>
+				</div>
+
+				
+
+		</div>
+		<div class="col-lg-12 end-line-border">
+			<div></div>
+		</div>
+	</div> <!-- .// ROW ** -->
+
+
+
 
 <hr>
 	<div class="row footer"> <!-- . ROW ** -->
