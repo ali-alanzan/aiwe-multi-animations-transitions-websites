@@ -535,15 +535,15 @@ Tech section
 }
 
 
-.header-skills div:last-of-type span {
-	/* margin: 3px; */
-	/* display: inline-block; */
-	/* background-color: #336188; */
-	/* color: #fff; */
-	/* padding: 8px; */
-	/* border-radius: 5px; */
-	/* text-align: center; */
-	/* font-size: 1.1em; */
+.header-skills span {
+	margin: 3px;
+	display: inline-block;
+	background-color: #336188;
+	color: #fff;
+	padding: 8px;
+	border-radius: 5px;
+	text-align: center;
+	font-size: 1.1em;
 }
 
 .header-skills .in-prograss {
@@ -566,3 +566,92 @@ Tech section
   border-radius: 100px;
   background: linear-gradient(to right, rgba(51, 105, 136, .1), rgba(51, 105, 136, 1));
 } 
+
+
+
+
+.en-gh {
+	margin: 10px auto;
+	box-shadow: 0 0px 4px #194e6d;
+	display: table;
+	padding: 10px;
+	color: #194e6d;
+	font-weight: bold;
+	font-family: Arial, tahoma;
+}
+
+
+
+
+.header-connect div {
+	background-color: #e8ebec;
+	padding: 10px 0;
+	margin-top: 10px;
+	margin-bottom: 0;
+}
+.header-connect div h3 {
+	margin: 0;
+	color: #336988 !important;
+}
+
+
+
+.header-connect div form {
+	display: table;
+	margin: 0 auto;
+	width: 50%;
+}
+
+.header-connect div .form-group {
+    width: 100%;
+    background-color: #e8ebec;
+}
+
+
+
+.header-connect div form .form-group label {
+	font-size: 1.3em;
+	color: #336988;
+	display: inline-block;
+	margin-top: 10px;
+	margin-bottom: 15px;
+	padding-bottom: 5px;
+	border-bottom: 1px solid #336988;
+}
+
+.header-connect div form .form-group input {
+	width: 100%;
+	border: none;
+	padding: 10px;
+	border-radius: 8px 0;
+	color: #336988;
+}
+
+
+
+.header-connect div form .form-group textarea {
+	width: 100%;
+	border: none;
+	padding: 10px;
+	border-radius: 8px 0;
+	height: 200px;
+}
+
+.header-connect div form .form-group input:focus, 
+.header-connect div form .form-group textarea:focus {
+	box-shadow: 0px 0px 4px #336988;
+}
+
+
+
+.spinner {
+	display: none;
+}
+.spinner i {
+	transition: all .3s ease-in-out;
+	-webkit-transition: all .3s ease-in-out;
+	-moz-transition: all .3s ease-in-out;
+	animation: spinnerPlay 1.5s linear 1ms infinite;
+	-webkit-animation: spinnerPlay 1.5s linear 1ms infinite;
+	-moz-animation: spinnerPlay 1.5s linear  1ms infinite;
+}

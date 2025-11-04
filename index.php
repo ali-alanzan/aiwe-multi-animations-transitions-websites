@@ -1,5 +1,6 @@
 <?php 
 $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
+include_once "inc/filters.php"
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -419,6 +420,76 @@ $dir='http://localhost/Aiwe-courses/2%20-%20alialanzan.online/v2/';
 
 	</div>  <!-- .// ROW ** -->
 
+
+
+
+
+	<div class="row">
+		<div class="col-lg-12">
+			<h3 class="text-center en-gh">
+				Enough Is Never Be Enough
+			</h3>
+		</div>
+	</div>
+
+	<div class="row header-connect"> <!-- . ROW ** -->
+		<div class="col-lg-12">
+			<form action="" method="post" name="connect" >
+				<div class="form-group">
+					<h3 class="text-left text-info">
+						Message Me
+					</h3>
+				</div>
+				<?php 
+if(isset($_POST['name']) && !empty($_POST['name'])):
+	$posts = [
+		'name' => Filter::String($_POST['name']),
+		'email' => Filter::Email($_POST['email']),
+		'message' => Filter::String($_POST['message']),
+		'ip' => $_SERVER['REMOTE_ADDR']
+	];
+	if(!empty($posts['email']) && !empty($posts['name']) &&  !empty($posts['message'])):
+		$ins_cn = $con->prepare("INSERT INTO connect (cn_name, cn_email, cn_message, cn_ip) VALUES (:name, :email, :message, :ip)");
+		foreach ($posts as $key => $value) {
+			$ins_cn->bindParam(':'.$key, $posts[$key], PDO::PARAM_STR);
+		}
+		$ins_cn->execute();
+		if($ins_cn->rowCount()):
+			$return['success'] = 'connect';
+			echo "Success";
+		endif;
+	else:
+		echo '<p class="text-danger">Name, Email, Message are required fields</p>';
+	endif;
+endif;
+				?>
+				<div class="form-group">
+					<label for="name">Name</label>
+					<input type="text" name="name" placeholder="Your Name" required>
+				</div>
+				<div class="form-group">
+					<label for="email">Email</label>
+					<input type="email" name="email" placeholder="email@example.com">
+				</div>
+				<div class="form-group">
+					<label for="message">Message</label>
+					<textarea name="message" placeholder="Your Message"></textarea>
+				</div>
+				<div class="form-group">
+					<button class="btn btn-success" type="submit">Submit</button>
+					<p class="text-left spinner">
+						Please Wait ... <i class="fas fa-spinner"></i>
+ 					</p>
+ 					<small class="text-left text-danger" style="display: none;"></small>
+				</div>
+			</form>
+		</div>
+	</div> <!-- .// ROW ** -->
+
+
+
+
+	
 
 <hr>
 	<div class="row footer"> <!-- . ROW ** -->
